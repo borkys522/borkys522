@@ -9,6 +9,7 @@ Based in Prague. Open to work in AI and crypto: marketing, community, product.
 | Project | What was broken | Pull request |
 | --- | --- | --- |
 | **marketingskills**<br>marketing skills for AI agents, 69k stars | The Meta Ads tool still used an API version that expired in 2024. | [#1300](https://github.com/coreyhaines31/marketingskills/pull/1300) |
+| **freqtrade**<br>crypto trading bot, 58k stars | Weeks in the weekly backtest report ran Tuesday to Monday. Now they run Monday to Sunday. | [#13873](https://github.com/freqtrade/freqtrade/pull/13873) |
 | **Excel MCP Server**<br>4.4k stars | DATEVALUE and TIMEVALUE accepted a plain number, where Excel returns an error. | [#425](https://github.com/haris-musa/excel-mcp-server/pull/425) |
 
 ### In review
